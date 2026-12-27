@@ -47,4 +47,4 @@ The alarm gives away the big dream and takes away the nightmare. Not one of 41 y
 
 100 ÷ (100 + gain) = the part you sell to take your own money home. Up 60%? 100 ÷ 160 = 63%.
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
